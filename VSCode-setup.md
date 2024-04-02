@@ -16,6 +16,13 @@ To run C++ in VSCode, you should install 2 extensions:
 
 <img width="700" alt="Screenshot 2024-04-02 at 8 10 35 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/9c501d4e-8e5d-4749-b510-eb4da9c0a891">
 
-In Code Runner, you can click on the gear icon, then Extension Settings, and then check the box that says "Code-Runner: Run in Terminal": 
+In Code Runner, you can click on the gear icon, then Extension Settings:
 
 <img width="565" alt="Screenshot 2024-04-02 at 8 13 07 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/6c0b3c6e-688a-4c66-b38e-ae66a81c7720">
+
+Then, search for "terminal" in the search box and check the box that says "Code-Runner: Run in Terminal": 
+
+
+<img width="1143" alt="Screenshot 2024-04-02 at 8 18 44 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/96302bbd-d086-43b3-a4d8-cbd36f3a8a4b">
+
+
