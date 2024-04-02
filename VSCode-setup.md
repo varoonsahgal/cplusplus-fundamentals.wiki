@@ -25,4 +25,11 @@ Then, search for "terminal" in the search box and check the box that says "Code-
 
 <img width="1143" alt="Screenshot 2024-04-02 at 8 18 44 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/96302bbd-d086-43b3-a4d8-cbd36f3a8a4b">
 
+Doing this will allow you to easily run C++ in the VSCode terminal directly.  Note that you may have to restart VSCode to allow the changes to take effect.
+
+
+If you have a C++ file, you can now just click on the play button that should show up and then click on the "Run Code" button.  Then, you should see output (if you are using cout) in the terminal directly:
+
+<img width="1095" alt="Screenshot 2024-04-02 at 8 22 07 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/438daff0-3acd-4bba-ba7e-c5e1dafa7723">
+
 
