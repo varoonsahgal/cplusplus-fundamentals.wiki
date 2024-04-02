@@ -1,0 +1,17 @@
+VSCode allows you to install extensions, by clicking on the small squares icon in the left hand menu:
+
+<img width="390" alt="Screenshot 2024-04-02 at 8 12 10 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/b5d7e80b-92fd-49ce-9887-17b7534981ef">
+
+
+
+To run C++ in VSCode, you should install 2 extensions:
+
+
+
+1. The C/C++ extension:
+
+<img width="688" alt="Screenshot 2024-04-02 at 8 10 01 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/4045f29c-6e2c-4456-a5b6-d6de9b42576e">
+
+2. The Code Runner extension:
+
+<img width="700" alt="Screenshot 2024-04-02 at 8 10 35 AM" src="https://github.com/varoonsahgal/cplusplus-fundamentals/assets/25653204/9c501d4e-8e5d-4749-b510-eb4da9c0a891">
